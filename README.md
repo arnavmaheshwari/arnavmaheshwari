@@ -64,7 +64,7 @@ I build production-grade web applications and backend systems, then push further
 <div align="center">
 
 <a href="https://github.com/arnavmaheshwari/E-KYC_Portal"><img src="./profile/pin-ekyc-portal.svg" width="47%" alt="E-KYC Portal" /></a>
-<a href="https://github.com/arnavmaheshwari/Employee-Manager-Application"><img src="./profile/pin-employee-manager.svg" width="47%" alt="Employee Manager Application" /></a>
+<a href="https://github.com/arnavmaheshwari/Finance_Tracker"><img src="./profile/pin-employee-manager.svg" width="47%" alt="Finance Tracker" /></a>
 
 <a href="https://github.com/arnavmaheshwari/Log-Classification-System"><img src="./profile/pin-log-classification.svg" width="47%" alt="Log Classification System" /></a>
 <a href="https://github.com/arnavmaheshwari/Medical-Chatbot"><img src="./profile/pin-medical-chatbot.svg" width="47%" alt="Medical Chatbot" /></a>
@@ -78,7 +78,7 @@ I build production-grade web applications and backend systems, then push further
 <br/>
 
 - **E-KYC Portal** - Secure enterprise KYC platform for insurance: search or create client KYC records, with document upload and route-guarded auth. `Angular` `Node.js` `Express` `PostgreSQL`
-- **Employee Manager Application** - Full-stack CRUD app for employee records with a layered REST API. `Angular` `Spring Boot` `MySQL`
+- **Finance Tracker** - Local-first financial management app for transactions, accounts, budgets, investments, and recurring reminders. `React` `NestJS` `TypeScript` `Prisma` `Microsoft SQL Server` `Ollama`
 - **Log Classification System** - Hybrid log classifier that routes logs through RegEx, BERT embeddings, or an LLM depending on complexity, served via FastAPI. `FastAPI` `Sentence-Transformers` `LangChain` `Google Gemini API`
 - **Medical Chatbot (RAG)** - RAG chatbot answering medical questions grounded in ingested PDFs, deployed via Docker with CI/CD. `Flask` `LangChain` `Pinecone` `Google Gemini API`
 - **Generative-AI Projects** - Two GenAI apps: source-cited news research RAG, and a natural-language-to-SQL assistant. `Streamlit` `LangChain` `FAISS` `Google Gemini API`
