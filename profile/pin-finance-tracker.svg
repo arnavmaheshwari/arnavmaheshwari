@@ -1,0 +1,44 @@
+<svg
+  width="400"
+  height="150"
+  viewBox="0 0 400 150"
+  fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  role="img"
+  aria-labelledby="titleId descId"
+>
+  <title id="titleId">Finance Tracker</title>
+  <desc id="descId">Local-first personal finance tracker for household budgets, accounts, investments, and reminders.</desc>
+  <style>
+    .header { font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif; fill: #70a5fd; }
+    .description { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdae; }
+    .gray { font: 400 12px 'Segoe UI', Ubuntu, Sans-Serif; fill: #38bdae; }
+  </style>
+
+  <rect x="0.5" y="0.5" rx="4.5" height="149" width="399" fill="#1a1b27" stroke="#e4e2e2" stroke-opacity="0" />
+
+  <g data-testid="card-title" transform="translate(25, 35)">
+    <g transform="translate(0, 0)">
+      <svg class="icon" x="0" y="-13" viewBox="0 0 16 16" width="16" height="16">
+        <path fill="#bf91f3" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 010-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1H4.5a1 1 0 00-1 1v6.322c.325-.234.72-.362 1.144-.362H12.5V1.5zM2.5 11.5a1 1 0 011-1H12.5v2.25H4.5a1 1 0 01-1-1h-1z" />
+      </svg>
+    </g>
+    <g transform="translate(25, 0)">
+      <text x="0" y="0" class="header">Finance_Tracker</text>
+    </g>
+  </g>
+
+  <g data-testid="main-card-body" transform="translate(0, 55)">
+    <text class="description" x="25" y="-5">
+      <tspan dy="1.2em" x="25">Local-first personal finance tracker for household budgets,</tspan>
+      <tspan dy="1.2em" x="25">accounts, investments, reminders, and CSV exports.</tspan>
+    </text>
+
+    <g transform="translate(30, 75)">
+      <g data-testid="primary-lang">
+        <circle cx="0" cy="-5" r="6" fill="#3178c6" />
+        <text class="gray" x="15">TypeScript</text>
+      </g>
+    </g>
+  </g>
+</svg>
