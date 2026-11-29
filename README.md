@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:8E75B2&height=200&section=header&text=Arnav%20Maheshwari&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20%2B%20AI%2FML&descAlignY=55&descSize=18" width="100%" alt="header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:8E75B2&height=200&section=header&text=Arnav%20Maheshwari&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%7C%20Software%20Engineer%20%7C%20AI%2FML%20Engineer&descAlignY=55&descSize=18" width="100%" alt="header banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Full-Stack+Developer;AI+%2F+ML+Engineer;Building+with+LLMs+%26+RAG;Angular+%2F+React+%2B+Spring+Boot+%2F+.NET" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Data+Engineer;Full-Stack+Developer;AI+%2F+ML+Engineer;Building+with+LLMs+%26+RAG;Azure+%7C+T-SQL+%7C+Angular+%2F+React" alt="Typing SVG" />
 
-I build production-grade web applications and backend systems, then push further and ship LLM-powered products on top of them - retrieval-augmented generation, semantic search, and agentic pipelines. Comfortable end-to-end: Angular/React on the front, Spring Boot/FastAPI/.NET on the back, LangChain/Google Gemini API for the AI layer.
+I build scalable data pipelines and production-grade web applications, then push further and ship LLM-powered products on top of them—retrieval-augmented generation, semantic search, and agentic workflows. Comfortable end-to-end: Azure and T-SQL for data engineering, Angular/React on the front, and modern backend and AI stacks to tie everything together.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnav-maheshwari)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arnavmaheshwari2003@gmail.com)
