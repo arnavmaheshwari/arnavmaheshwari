@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Data+Engineer;Full-Stack+Developer;AI+%2F+ML+Engineer;Building+with+LLMs+%26+RAG;Azure+%7C+T-SQL+%7C+Angular+%2F+React" alt="Typing SVG" />
 
-I build scalable data pipelines and production-grade web applications, then push further and ship LLM-powered products on top of them—retrieval-augmented generation, semantic search, and agentic workflows. Comfortable end-to-end: Azure and T-SQL for data engineering, Angular/React on the front, and modern backend and AI stacks to tie everything together.
+I build scalable data pipelines and production-grade web applications, then push further and ship LLM-powered products on top of them - retrieval-augmented generation, semantic search, and agentic workflows. Comfortable end-to-end: Azure and T-SQL for data engineering, Angular/React on the front, and modern backend and AI stacks to tie everything together.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnav-maheshwari)
 [![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arnavmaheshwari2003@gmail.com)
