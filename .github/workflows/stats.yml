@@ -6,7 +6,7 @@ on:
   workflow_dispatch: {}        # lets you trigger it manually from the Actions tab
   push:
     branches:
-      - main                   # regenerates whenever you push to main
+      - master               # regenerates whenever you push to master
 
 jobs:
   build:
@@ -41,12 +41,12 @@ jobs:
           path: profile/pin-ekyc-portal.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Generate pin - Employee Manager Application
+      - name: Generate pin - Finance Tracker
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: pin
-          options: username=arnavmaheshwari&repo=Employee-Manager-Application&theme=tokyonight&hide_border=true
-          path: profile/pin-employee-manager.svg
+          options: username=arnavmaheshwari&repo=Finance_Tracker&theme=tokyonight&hide_border=true
+          path: profile/pin-finance-tracker.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate pin - Log Classification System
