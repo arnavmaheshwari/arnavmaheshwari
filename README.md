@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:8E75B2&height=200&section=header&text=Arnav%20Maheshwari&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%7C%20Software%20Engineer%20%7C%20AI%2FML%20Engineer&descAlignY=55&descSize=18" width="100%" alt="header banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9EF7,100:8E75B2&height=200&section=header&text=Arnav%20Maheshwari&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Engineer%20%7C%20Full-Stack%20Developer%20%7C%20AI%2FML%20Engineer&descSize=16&descAlignY=58&descAlign=50" alt="header banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Data+Engineer;Full-Stack+Developer;AI+%2F+ML+Engineer;Building+with+LLMs+%26+RAG;Azure+%7C+T-SQL+%7C+Angular+%2F+React" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=Data+Engineer;Full-Stack+Developer;AI+%2F+ML+Engineer" alt="typing roles" />
 
-I build scalable data pipelines and production-grade web applications, then push further and ship LLM-powered products on top of them - retrieval-augmented generation, semantic search, and agentic workflows. Comfortable end-to-end: Azure and T-SQL for data engineering, Angular/React on the front, and modern backend and AI stacks to tie everything together.
+I build scalable data pipelines and production-grade web applications, then push further and ship LLM-powered products on top of them - retrieval-augmented generation, semantic search, and agentic workflows.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arnav-maheshwari)
-[![Gmail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arnavmaheshwari2003@gmail.com)
+[![Gmail](https://img.shields.io/badge/Email-D14838?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arnavmaheshwari2003@gmail.com)
 
 <br/>
 
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="dev quote" width="450"/>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="dev quote" width="450" />
 
 </div>
 
@@ -64,7 +64,7 @@ I build scalable data pipelines and production-grade web applications, then push
 <div align="center">
 
 <a href="https://github.com/arnavmaheshwari/E-KYC_Portal"><img src="./profile/pin-ekyc-portal.svg" width="47%" alt="E-KYC Portal" /></a>
-<a href="https://github.com/arnavmaheshwari/Finance_Tracker"><img src="./profile/pin-employee-manager.svg" width="47%" alt="Finance Tracker" /></a>
+<a href="https://github.com/arnavmaheshwari/Finance_Tracker"><img src="./profile/pin-finance-tracker.svg" width="47%" alt="Finance Tracker" /></a>
 
 <a href="https://github.com/arnavmaheshwari/Log-Classification-System"><img src="./profile/pin-log-classification.svg" width="47%" alt="Log Classification System" /></a>
 <a href="https://github.com/arnavmaheshwari/Medical-Chatbot"><img src="./profile/pin-medical-chatbot.svg" width="47%" alt="Medical Chatbot" /></a>
@@ -78,8 +78,8 @@ I build scalable data pipelines and production-grade web applications, then push
 <br/>
 
 - **E-KYC Portal** - Secure enterprise KYC platform for insurance: search or create client KYC records, with document upload and route-guarded auth. `Angular` `Node.js` `Express` `PostgreSQL`
-- **Finance Tracker** - Local-first financial management app for transactions, accounts, budgets, investments, and recurring reminders. `React` `NestJS` `TypeScript` `Prisma` `Microsoft SQL Server` `Ollama`
-- **Log Classification System** - Hybrid log classifier that routes logs through RegEx, BERT embeddings, or an LLM depending on complexity, served via FastAPI. `FastAPI` `Sentence-Transformers` `LangChain` `Google Gemini API`
+- **Finance Tracker** - Local-first financial management app for transactions, accounts, budgets, investments, and recurring reminders. `React` `NestJS` `TypeScript` `Prisma` `Microsoft SQL Server`
+- **Log Classification System** - Hybrid log classifier that routes logs through RegEx, BERT embeddings, or an LLM depending on complexity, served via FastAPI. `FastAPI` `Sentence-Transformers` `LLM` `Docker`
 - **Medical Chatbot (RAG)** - RAG chatbot answering medical questions grounded in ingested PDFs, deployed via Docker with CI/CD. `Flask` `LangChain` `Pinecone` `Google Gemini API`
 - **Generative-AI Projects** - Two GenAI apps: source-cited news research RAG, and a natural-language-to-SQL assistant. `Streamlit` `LangChain` `FAISS` `Google Gemini API`
 
